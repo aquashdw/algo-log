@@ -1,3 +1,4 @@
+// https://acmicpc.net/problem/25501
 package boj.kot.p25501
 
 import java.io.BufferedReader
