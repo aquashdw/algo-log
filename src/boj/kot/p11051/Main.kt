@@ -7,7 +7,8 @@ import java.io.InputStreamReader
 
 fun main() {
     val reader = BufferedReader(InputStreamReader(System.`in`))
-    val (n, k) = (reader.readLine() ?: throw IllegalArgumentException()).split(" ")
+    val (n, k) = (reader.readLine() ?: throw IllegalArgumentException())
+        .split(" ")
         .map { it.toInt() }
     if (n == 1 || k == 0 || n == k) {
         println(1)
